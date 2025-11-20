@@ -1,0 +1,23 @@
+from .defaultconfig_exploration import DefaultConfigExploration
+
+
+class Config(DefaultConfigExploration):
+    """
+    Options class for the exploration setting
+    """
+    verbose = 2
+    static_exploration = True 
+
+    # safempc
+    beta_safety = 2.0
+    n_safe = 4
+    n_perf = 0
+    r = 1
+
+
+    def __init__(self):
+        """ """
+        super(Config,self).__init__(__file__)
+        
+            
+            
